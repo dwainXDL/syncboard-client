@@ -4,8 +4,9 @@ import viteLogo from './assets/vite.svg'
 import heroImg from './assets/hero.png'
 import './App.css'
 import TaskCard from './components/TaskCard'
-
+import TaskCardProps from './components/TaskCardProps'
 function App() {
+  const dueDate="Monday"
   const [count, setCount] = useState(0)
 
   return (
@@ -126,6 +127,10 @@ function App() {
         <main>
           <h1>Syncboard</h1>
           <TaskCard />
+          <br/>
+          <TaskCardProps title="Design login" assignee="Nimali" due="Friday" done={false} />
+          <br/>
+          <TaskCardProps title="Fix bug" due={dueDate} done tags={['ui','urgent']} />
         </main>
         { /* a comment */ }
       </body>
